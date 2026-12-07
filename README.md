@@ -142,7 +142,7 @@ A primeira versão do CoordRelayWebFoi apresentada no congresso internacional _X
 GUEDES, M. R.; JUNIOR, J. C. dos; BERNARDES, W. M. S. _Calculating protection devices
 parameters by using open-source PandaPower software. In: THE XIV LATIN-AMERICAN
 CONGRESS ON ELECTRICITY GENERATION AND TRANSMISSION-CLAGTEE2022_,
-14., 2022, Rio de Janeiro - RJ. Anais eletrônicos... Guaratinguetá- SP: UNESP, 2022. p. 1-8
+14., 2022, Rio de Janeiro - RJ. Anais eletrônicos... Guaratinguetá- SP: UNESP, 2022. p. 1-8.
 
 ## Agradecimentos
 O presente trabalho foi realizado com apoio da Fundação de Amparo à Pesquisa do Estado de Minas Gerais (FAPEMIG) (Demanda Universal, APQ-2176-22, APQ-04929-22, APQ-00058-25), Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq) (406881/2022-7, 421740/2025-6, e Processo n. SEI 23117.014956/2021-10), e do Programa de Pós-Graduação em Engenharia Elétrica (PPGEELT) da Faculdade de Engenharia Elétrica
