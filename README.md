@@ -128,7 +128,13 @@ NC representa o número do circuito e deve ser atribuído onde existe mais de um
 | 10 | 9997 | 1 | R18 |
 | 11 | 9997 | 1 | R19 |
 
+## Licenciamento e solicitação de acesso
 
+O código-fonte desenvolvido para este projeto possui registro junto ao Instituto Nacional da Propriedade Industrial (INPI). Dessa forma, visando ao controle de utilização e à preservação dos direitos de propriedade intelectual, o acesso ao repositório é restrito.
+
+Os interessados em obter acesso ao código-fonte deverão realizar uma solicitação por meio do link do repositório, sujeita à análise e autorização dos responsáveis pelo projeto.
+
+A disponibilização do código está condicionada à autorização prévia, não sendo permitida sua utilização, reprodução ou distribuição sem a devida permissão.
 
 ## Publicação Científica
 A primeira versão do CoordRelayWebFoi apresentada no congresso internacional _XIV Latin American Congress on Electricity, Generation and Transmission- CLAGTEE 2022_ na cidade de Rio de Janeiro - RJ entre 29 de Novembro de 2022 a 01 de Dezembro de 2022, demonstrando assim, o potencial da ferramenta para o setor de energia elétrica nacional.
