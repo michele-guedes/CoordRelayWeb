@@ -90,8 +90,6 @@ A seguir, são apresentados os parâmetros utilizados para a modelagem dos compo
 | `max_step` | Passo máximo do shunt com o qual os valores de potência são multiplicados. |
 | `in_service` | Informa se o elemento está ou não em operação. Adote `True` caso esteja em operação e `False` caso contrário. |
 
-
-
   
 </table>
 
@@ -102,7 +100,11 @@ Nessa planilha deve ser atribuído o valor 9997 aos relés conectados diretament
 
 NC representa o número do circuito e deve ser atribuído onde existe mais de uma carga.
 
-<img width="558" height="470" alt="image" src="https://github.com/user-attachments/assets/11f8ade4-31f5-4170-883b-9cd3b3081354" />
+<div align="center">
+  <img src="LINK_DA_IMAGEM" width="558" alt="Sistema elétrico com 11 barras">
+
+  <p><strong>Figura 1 – Sistema elétrico com 11 barras – Estudo de Caso.</strong></p>
+</div>
 
 ### Exemplo ilustrativo de disposição dos relés de proteção
 
