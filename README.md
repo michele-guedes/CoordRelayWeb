@@ -132,7 +132,7 @@ NC representa o número do circuito e deve ser atribuído onde existe mais de um
 
 O código-fonte desenvolvido para este projeto possui registro junto ao Instituto Nacional da Propriedade Industrial (INPI). Dessa forma, visando ao controle de utilização e à preservação dos direitos de propriedade intelectual, o acesso ao repositório é restrito.
 
-Os interessados em obter acesso ao código-fonte deverão realizar uma solicitação por meio do link do repositório, sujeita à análise e autorização dos responsáveis pelo projeto.
+Os interessados em obter acesso ao código-fonte deverão realizar uma solicitação por meio do link [https://github.com/michele-guedes/CoordRelayWeb_codigo_fonte.git], sujeita à análise e autorização dos responsáveis pelo projeto.
 
 A disponibilização do código está condicionada à autorização prévia, não sendo permitida sua utilização, reprodução ou distribuição sem a devida permissão.
 
