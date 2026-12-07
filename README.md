@@ -100,8 +100,11 @@ Nessa planilha deve ser atribuído o valor 9997 aos relés conectados diretament
 
 NC representa o número do circuito e deve ser atribuído onde existe mais de uma carga.
 
+
+
+
 <div align="center">
-  <img src="LINK_DA_IMAGEM" width="558" alt="Sistema elétrico com 11 barras">
+  <img width="425" height="351" alt="image" src="https://github.com/user-attachments/assets/6f591bc6-bc12-4b7e-b714-e38def35682b" />
 
   <p><strong>Figura 1 – Sistema elétrico com 11 barras – Estudo de Caso.</strong></p>
 </div>
