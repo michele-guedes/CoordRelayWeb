@@ -96,24 +96,39 @@ A seguir, são apresentados os parâmetros utilizados para a modelagem dos compo
 </table>
 
 
-## Instruções para preenchimento da planilha de relés
+## Instruções para preenchimento da planilha de pares de relés
 
-| DE | PARA |
-|---:|---:|
-| 1 | 2 |
-| 2 | 3 |
-| 3 | 4 |
-| 3 | 5 |
-| 4 | 9997 |
-| 4 | 9997 |
-| 4 | 9997 |
-| 5 | 9997 |
-| 5 | 9997 |
-| 10 | 6 |
-| 11 | 9997 |
-| 12 | 3 |
-| 13 | 3 |
-| 14 | 5 |
+Nessa planilha deve ser atribuído o valor 9997 aos relés conectados diretamente à carga.
+
+NC representa o número do circuito e deve ser atribuído onde existe mais de uma carga.
+
+<img width="558" height="470" alt="image" src="https://github.com/user-attachments/assets/11f8ade4-31f5-4170-883b-9cd3b3081354" />
+
+### Exemplo ilustrativo de disposição dos relés de proteção
+
+| DE | PARA | NC | NOME |
+|---:|---:|---:|:---|
+| 1 | 2 | 1 | R1 |
+| 2 | 3 | 1 | R2 |
+| 3 | 4 | 1 | R3 |
+| 3 | 5 | 1 | R4 |
+| 4 | 9997 | 1 | R5 |
+| 4 | 9997 | 2 | R6 |
+| 4 | 9997 | 3 | R7 |
+| 5 | 9997 | 1 | R8 |
+| 5 | 9997 | 2 | R9 |
+| 2 | 6 | 1 | R10 |
+| 6 | 9997 | 1 | R11 |
+| 6 | 7 | 2 | R12 |
+| 7 | 8 | 1 | R13 |
+| 7 | 9 | 1 | R14 |
+| 8 | 10 | 1 | R15 |
+| 8 | 11 | 1 | R16 |
+| 9 | 9997 | 1 | R17 |
+| 10 | 9997 | 1 | R18 |
+| 11 | 9997 | 1 | R19 |
+
+
 
 ## Publicação Científica
 A primeira versão do CoordRelayWebFoi apresentada no congresso internacional _XIV Latin American Congress on Electricity, Generation and Transmission- CLAGTEE 2022_ na cidade de Rio de Janeiro - RJ entre 29 de Novembro de 2022 a 01 de Dezembro de 2022, demonstrando assim, o potencial da ferramenta para o setor de energia elétrica nacional.
