@@ -27,7 +27,7 @@ A seguir, são apresentados os parâmetros utilizados para a modelagem dos compo
 |---|---|
 | `bus` | Nome da barra. |
 | `vn_kv` | Tensão nominal da barra em kV. |
-| `zone` | Definir como `None` para cada barra, pois não foi adotado para este projeto. |
+| `zone` | Definir como *`None`* para cada barra, pois não foi adotado para este projeto. |
 | `in_service` | Informa se a barra está ou não em operação. Adote *`True`* caso esteja em operação e *`False`* caso contrário. |
 | `type` | Referente ao tipo de barra. Adote `b` para todas as barras. |
 
