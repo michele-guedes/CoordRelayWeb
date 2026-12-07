@@ -137,7 +137,7 @@ NC representa o número do circuito e deve ser atribuído onde existe mais de um
 
 O código-fonte desenvolvido para este projeto possui registro junto ao Instituto Nacional da Propriedade Industrial (INPI). Dessa forma, visando ao controle de utilização e à preservação dos direitos de propriedade intelectual, o acesso ao repositório é restrito.
 
-Os interessados em acessar o código-fonte do aplicativo deverão realizar a solicitação por meio do formulário disponibilizado no link [https://docs.google.com/forms/d/e/1FAIpQLSdrrCgJaEivxRBRRg_1RJ55ahYz3Jgj8fD7gzHMMqVR3swswQ/viewform?usp=publish-editor], estando o acesso condicionado à análise e à autorização dos responsáveis pelo projeto.
+Os interessados em acessar o código-fonte do aplicativo deverão preencher o formulário de [solicitação de acesso](https://docs.google.com/forms/d/e/1FAIpQLSdrrCgJaEivxRBRRg_1RJ55ahYz3Jgj8fD7gzHMMqVR3swswQ/viewform?usp=publish-editor), sujeito à análise e autorização dos responsáveis pelo projeto, estando o acesso condicionado à análise e à autorização dos responsáveis pelo projeto.
 
 A disponibilização do código está condicionada à autorização prévia, não sendo permitida sua utilização, reprodução ou distribuição sem a devida permissão.
 
