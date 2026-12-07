@@ -1,0 +1,54 @@
+
+name: Solicitar acesso ao código-fonte
+description: Formulário para solicitar acesso ao repositório privado do projeto.
+title: "[Solicitação de acesso] "
+labels: ["Solicitação de acesso"]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado pelo interesse na ferramenta!
+        Preencha os campos abaixo para solicitar acesso ao código-fonte.
+
+  - type: input
+    id: nome
+    attributes:
+      label: Nome completo
+      placeholder: Informe seu nome completo
+    validations:
+      required: true
+
+  - type: input
+    id: github
+    attributes:
+      label: Usuário do GitHub
+      description: Informe seu nome de usuário no GitHub.
+      placeholder: exemplo: usuario123
+    validations:
+      required: true
+
+  - type: input
+    id: instituicao
+    attributes:
+      label: Instituição ou empresa
+      placeholder: Informe sua instituição
+    validations:
+      required: false
+
+  - type: textarea
+    id: finalidade
+    attributes:
+      label: Finalidade da solicitação
+      description: Explique para qual finalidade deseja acessar o código-fonte.
+      placeholder: Descreva brevemente o objetivo da solicitação.
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: responsabilidade
+    attributes:
+      label: Declaração
+      options:
+        - label: Estou ciente de que o acesso depende de análise e autorização dos responsáveis pelo projeto.
+          required: true
